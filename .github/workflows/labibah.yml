@@ -1,0 +1,68 @@
+name: Labibah autopost
+
+on:
+  schedule:
+    # Waktu dalam UTC. Malaysia = UTC+8.
+    # Dijadualkan 5 minit awal kerana GitHub kadang-kadang lewat beberapa minit.
+    - cron: "55 22 * * *"   # 6:55 pagi MYT  -> ~7:00 pagi
+    - cron: "55 4 * * *"    # 12:55 tgh hari -> ~1:00 tengah hari
+    - cron: "55 10 * * *"   # 6:55 petang    -> ~7:00 malam
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry-run (tidak post, cuma papar teks)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: labibah
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      DISABLE_THREADS: ${{ vars.DISABLE_THREADS || '0' }}
+      DISABLE_INSTAGRAM: ${{ vars.DISABLE_INSTAGRAM || '0' }}
+      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: |
+          sudo apt-get install -y -q fonts-dejavu-core > /dev/null
+          pip install -q -r requirements.txt
+
+      - name: Sediakan artikel & kad gambar
+        run: python labibah.py prepare
+
+      - name: Simpan kad gambar (perlu URL awam untuk Instagram)
+        if: env.DRY_RUN != '1'
+        run: |
+          git config user.name "Labibah"
+          git config user.email "labibah@users.noreply.github.com"
+          git add cards state.json pending.json
+          git commit -m "Labibah: sediakan posting" || true
+          git push
+          sleep 10
+
+      - name: Post ke Threads, Instagram
+        run: python labibah.py publish
+
+      - name: Simpan state
+        if: always() && env.DRY_RUN != '1'
+        run: |
+          git add -A cards state.json
+          git rm -q --cached pending.json 2>/dev/null || true
+          git commit -m "Labibah: posting selesai" || true
+          git push
