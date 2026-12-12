@@ -1,0 +1,34 @@
+name: Labibah - perbaharui token Meta
+
+# Token Threads & Instagram tamat dalam 60 hari. Workflow ini memperbaharuinya
+# setiap 2 minggu dan menyimpan semula ke GitHub Secrets.
+# Perlu secret GH_PAT: fine-grained token untuk repo ini dengan kebenaran "Secrets: Read and write".
+
+on:
+  schedule:
+    - cron: "17 2 1,15 * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GH_PAT }}
+    steps:
+      - name: Threads
+        if: env.GH_TOKEN != ''
+        env:
+          TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          [ -z "$TOKEN" ] && { echo "Tiada token Threads"; exit 0; }
+          NEW=$(curl -sf "https://graph.threads.net/refresh_access_token?grant_type=th_refresh_token&access_token=$TOKEN" | jq -r .access_token)
+          [ -n "$NEW" ] && [ "$NEW" != "null" ] && gh secret set THREADS_ACCESS_TOKEN -R "$GITHUB_REPOSITORY" --body "$NEW" && echo "Threads diperbaharui"
+
+      - name: Instagram
+        if: env.GH_TOKEN != ''
+        env:
+          TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          [ -z "$TOKEN" ] && { echo "Tiada token IG"; exit 0; }
+          NEW=$(curl -sf "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$TOKEN" | jq -r .access_token)
+          [ -n "$NEW" ] && [ "$NEW" != "null" ] && gh secret set IG_ACCESS_TOKEN -R "$GITHUB_REPOSITORY" --body "$NEW" && echo "Instagram diperbaharui"
