@@ -1,11 +1,14 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html"
     ],
     "Akhlak": [
       "https://www.ahmadsabri.org/2025/03/30032025-adab.html"
+    ],
+    "Kepimpinan": [
+      "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html"
     ]
   },
   "log": [
@@ -24,6 +27,16 @@
       "label": "Akhlak",
       "title": "ADAB",
       "url": "https://www.ahmadsabri.org/2025/03/30032025-adab.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-14T03:35+08:00",
+      "label": "Kepimpinan",
+      "title": "Empowering Education: Why Listening to Students' Voices Matters",
+      "url": "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
