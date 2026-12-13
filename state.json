@@ -1,5 +1,20 @@
 {
-  "next_label": 0,
-  "posted": {},
-  "log": []
+  "next_label": 1,
+  "posted": {
+    "Hadis": [
+      "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html"
+    ]
+  },
+  "log": [
+    {
+      "time": "2026-12-13T10:26+08:00",
+      "label": "Hadis",
+      "title": "Jangan Balas Celaan dengan Celaan: Pesanan Nabi SAW",
+      "url": "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    }
+  ]
 }
