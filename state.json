@@ -1,5 +1,5 @@
 {
-  "next_label": 3,
+  "next_label": 4,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html"
@@ -9,6 +9,9 @@
     ],
     "Kepimpinan": [
       "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html"
+    ],
+    "Psikologi": [
+      "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html"
     ]
   },
   "log": [
@@ -37,6 +40,16 @@
       "label": "Kepimpinan",
       "title": "Empowering Education: Why Listening to Students' Voices Matters",
       "url": "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-14T10:14+08:00",
+      "label": "Psikologi",
+      "title": "Maximizing Your Time Management and Productivity: How to Be an Asset Rather Than a Liability in Achieving Your Personal and Professional Goals",
+      "url": "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
