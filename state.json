@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html"
@@ -15,6 +15,9 @@
     ],
     "Budaya Organisasi": [
       "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html"
+    ],
+    "Komunikasi": [
+      "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html"
     ]
   },
   "log": [
@@ -63,6 +66,16 @@
       "label": "Budaya Organisasi",
       "title": "The What vs The Who: Anak Buah Tidak Lari daripada Kerja, tetapi daripada Ketua",
       "url": "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-15T05:45+08:00",
+      "label": "Komunikasi",
+      "title": "Unpacking the Phrase: \"Speak Only When You Are Spoken To\"",
+      "url": "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
