@@ -1,5 +1,5 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -10,7 +10,8 @@
       "https://www.ahmadsabri.org/2023/04/08042023-dont-throw-stones-if-your.html"
     ],
     "Kepimpinan": [
-      "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html"
+      "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html",
+      "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html"
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html"
@@ -98,6 +99,16 @@
       "label": "Akhlak",
       "title": "Don't throw stones if your house is made of glass",
       "url": "https://www.ahmadsabri.org/2023/04/08042023-dont-throw-stones-if-your.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-16T08:48+08:00",
+      "label": "Kepimpinan",
+      "title": "Learning Pyramid",
+      "url": "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
