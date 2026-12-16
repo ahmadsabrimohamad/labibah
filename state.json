@@ -1,5 +1,5 @@
 {
-  "next_label": 4,
+  "next_label": 5,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -18,7 +18,8 @@
       "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html"
     ],
     "Budaya Organisasi": [
-      "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html"
+      "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html",
+      "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html"
     ],
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html"
@@ -120,6 +121,16 @@
       "label": "Psikologi",
       "title": "Go Above and Beyond",
       "url": "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-16T17:59+08:00",
+      "label": "Budaya Organisasi",
+      "title": "Pelan Strategik Organisasi (PSO) Jabatan Pendidikan Negeri Perlis",
+      "url": "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
