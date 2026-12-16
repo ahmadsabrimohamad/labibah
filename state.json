@@ -1,9 +1,10 @@
 {
-  "next_label": 0,
+  "next_label": 1,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
-      "https://www.ahmadsabri.org/2020/04/moonsighting-ramadan-1441-moonsighting.html"
+      "https://www.ahmadsabri.org/2020/04/moonsighting-ramadan-1441-moonsighting.html",
+      "https://www.ahmadsabri.org/2011/12/al-hujurat-ayat-11-dan-12.html"
     ],
     "Akhlak": [
       "https://www.ahmadsabri.org/2025/03/30032025-adab.html",
@@ -142,6 +143,16 @@
       "label": "Komunikasi",
       "title": "Effective Communication: Persist and Pause",
       "url": "https://www.ahmadsabri.org/2023/09/01092023-effective-communication.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-17T04:04+08:00",
+      "label": "Hadis",
+      "title": "Jangan Mempersenda, Jangan Mengumpat: Renungan Surah al-Hujurat Ayat 11 dan 12",
+      "url": "https://www.ahmadsabri.org/2011/12/al-hujurat-ayat-11-dan-12.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
