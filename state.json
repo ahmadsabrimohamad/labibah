@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -22,7 +22,8 @@
       "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html"
     ],
     "Komunikasi": [
-      "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html"
+      "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
+      "https://www.ahmadsabri.org/2023/09/01092023-effective-communication.html"
     ]
   },
   "log": [
@@ -131,6 +132,16 @@
       "label": "Budaya Organisasi",
       "title": "Pelan Strategik Organisasi (PSO) Jabatan Pendidikan Negeri Perlis",
       "url": "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-16T23:41+08:00",
+      "label": "Komunikasi",
+      "title": "Effective Communication: Persist and Pause",
+      "url": "https://www.ahmadsabri.org/2023/09/01092023-effective-communication.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
