@@ -1,5 +1,5 @@
 {
-  "next_label": 3,
+  "next_label": 4,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -14,7 +14,8 @@
       "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html"
     ],
     "Psikologi": [
-      "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html"
+      "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
+      "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html"
     ],
     "Budaya Organisasi": [
       "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html"
@@ -109,6 +110,16 @@
       "label": "Kepimpinan",
       "title": "Learning Pyramid",
       "url": "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-16T12:53+08:00",
+      "label": "Psikologi",
+      "title": "Go Above and Beyond",
+      "url": "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
