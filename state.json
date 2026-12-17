@@ -1,5 +1,5 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -13,7 +13,8 @@
     ],
     "Kepimpinan": [
       "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html",
-      "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html"
+      "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html",
+      "https://www.ahmadsabri.org/2025/04/26042025-if-you-want-to-make-everyone.html"
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
@@ -164,6 +165,16 @@
       "label": "Akhlak",
       "title": "Ravenous (Gelojoh/Gopoh/Lahap)",
       "url": "https://www.ahmadsabri.org/2023/05/13052023-ravenous-gelojohgopohlahap.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-17T19:18+08:00",
+      "label": "Kepimpinan",
+      "title": "If You Want to Make Everyone Happy, Don’t Be a Leader. Sell Ice Cream Instead",
+      "url": "https://www.ahmadsabri.org/2025/04/26042025-if-you-want-to-make-everyone.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
