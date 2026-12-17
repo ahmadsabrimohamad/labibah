@@ -1,5 +1,5 @@
 {
-  "next_label": 3,
+  "next_label": 4,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -18,7 +18,8 @@
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
-      "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html"
+      "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html",
+      "https://www.ahmadsabri.org/2026/12/blog-post_16.html"
     ],
     "Budaya Organisasi": [
       "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html",
@@ -175,6 +176,16 @@
       "label": "Kepimpinan",
       "title": "If You Want to Make Everyone Happy, Don’t Be a Leader. Sell Ice Cream Instead",
       "url": "https://www.ahmadsabri.org/2025/04/26042025-if-you-want-to-make-everyone.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-18T00:58+08:00",
+      "label": "Psikologi",
+      "title": "Ukur Berkali-kali, Potong Sekali: Seni Berhati-hati dan Menjauhi Sifat Gopoh",
+      "url": "https://www.ahmadsabri.org/2026/12/blog-post_16.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
