@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -28,7 +28,8 @@
     ],
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
-      "https://www.ahmadsabri.org/2023/09/01092023-effective-communication.html"
+      "https://www.ahmadsabri.org/2023/09/01092023-effective-communication.html",
+      "https://www.ahmadsabri.org/2026/12/blog-post_717.html"
     ]
   },
   "log": [
@@ -197,6 +198,16 @@
       "label": "Budaya Organisasi",
       "title": "Transformation! Please join us, or be a spectator!",
       "url": "https://www.ahmadsabri.org/2023/05/07052023-transformation-please-join-us.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-18T18:51+08:00",
+      "label": "Komunikasi",
+      "title": "Menjaga Rahsia: Tanda Amanah dan Kemuliaan Peribadi Mukmin",
+      "url": "https://www.ahmadsabri.org/2026/12/blog-post_717.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
