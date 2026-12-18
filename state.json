@@ -1,5 +1,5 @@
 {
-  "next_label": 4,
+  "next_label": 5,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -23,7 +23,8 @@
     ],
     "Budaya Organisasi": [
       "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html",
-      "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html"
+      "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html",
+      "https://www.ahmadsabri.org/2023/05/07052023-transformation-please-join-us.html"
     ],
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
@@ -186,6 +187,16 @@
       "label": "Psikologi",
       "title": "Ukur Berkali-kali, Potong Sekali: Seni Berhati-hati dan Menjauhi Sifat Gopoh",
       "url": "https://www.ahmadsabri.org/2026/12/blog-post_16.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-18T09:50+08:00",
+      "label": "Budaya Organisasi",
+      "title": "Transformation! Please join us, or be a spectator!",
+      "url": "https://www.ahmadsabri.org/2023/05/07052023-transformation-please-join-us.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
