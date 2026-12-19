@@ -1,5 +1,5 @@
 {
-  "next_label": 3,
+  "next_label": 4,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -22,7 +22,8 @@
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
       "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html",
-      "https://www.ahmadsabri.org/2026/12/blog-post_16.html"
+      "https://www.ahmadsabri.org/2026/12/blog-post_16.html",
+      "https://www.ahmadsabri.org/2023/09/08092023-choosing-your-circle-how.html"
     ],
     "Budaya Organisasi": [
       "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html",
@@ -241,6 +242,16 @@
       "label": "Kepimpinan",
       "title": "The Power of Purposeful Questions in Educational Leadership",
       "url": "https://www.ahmadsabri.org/2023/08/23082023-power-of-purposeful-questions.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-19T23:37+08:00",
+      "label": "Psikologi",
+      "title": "Choosing Your Circle: How Positive Vibes Can Transform Your Leadership",
+      "url": "https://www.ahmadsabri.org/2023/09/08092023-choosing-your-circle-how.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
