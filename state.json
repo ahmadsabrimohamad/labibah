@@ -1,5 +1,5 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -16,7 +16,8 @@
     "Kepimpinan": [
       "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html",
       "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html",
-      "https://www.ahmadsabri.org/2025/04/26042025-if-you-want-to-make-everyone.html"
+      "https://www.ahmadsabri.org/2025/04/26042025-if-you-want-to-make-everyone.html",
+      "https://www.ahmadsabri.org/2023/08/23082023-power-of-purposeful-questions.html"
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
@@ -230,6 +231,16 @@
       "label": "Akhlak",
       "title": "Allahumma Inni A'uzubika minal Kufri wal Faqr: Mengapa Kekufuran Digandingkan dengan Kefakiran?",
       "url": "https://www.ahmadsabri.org/2011/09/blog-post.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-19T18:22+08:00",
+      "label": "Kepimpinan",
+      "title": "The Power of Purposeful Questions in Educational Leadership",
+      "url": "https://www.ahmadsabri.org/2023/08/23082023-power-of-purposeful-questions.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
