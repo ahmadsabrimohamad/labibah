@@ -1,11 +1,12 @@
 {
-  "next_label": 0,
+  "next_label": 1,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
       "https://www.ahmadsabri.org/2020/04/moonsighting-ramadan-1441-moonsighting.html",
       "https://www.ahmadsabri.org/2011/12/al-hujurat-ayat-11-dan-12.html",
-      "https://www.ahmadsabri.org/2026/12/blog-post_14.html"
+      "https://www.ahmadsabri.org/2026/12/blog-post_14.html",
+      "https://www.ahmadsabri.org/2021/03/24032021-celakakah-mereka-yang-bersolat.html"
     ],
     "Akhlak": [
       "https://www.ahmadsabri.org/2025/03/30032025-adab.html",
@@ -274,6 +275,16 @@
       "label": "Komunikasi",
       "title": "Why Argue When You Can Discuss?",
       "url": "https://www.ahmadsabri.org/2025/03/29032025-why-argue-when-you-can-discuss.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-20T23:54+08:00",
+      "label": "Hadis",
+      "title": "Celakakah Mereka yang Bersolat? Baca Maklumat dengan Sempurna",
+      "url": "https://www.ahmadsabri.org/2021/03/24032021-celakakah-mereka-yang-bersolat.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
