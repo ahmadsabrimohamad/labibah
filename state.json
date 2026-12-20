@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -34,7 +34,8 @@
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
       "https://www.ahmadsabri.org/2023/09/01092023-effective-communication.html",
-      "https://www.ahmadsabri.org/2026/12/blog-post_717.html"
+      "https://www.ahmadsabri.org/2026/12/blog-post_717.html",
+      "https://www.ahmadsabri.org/2025/03/29032025-why-argue-when-you-can-discuss.html"
     ]
   },
   "log": [
@@ -263,6 +264,16 @@
       "label": "Budaya Organisasi",
       "title": "Auditing the Auditors: Who Watches the Watchmen?",
       "url": "https://www.ahmadsabri.org/2025/03/08032025-auditing-auditors-who-watches.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-20T18:28+08:00",
+      "label": "Komunikasi",
+      "title": "Why Argue When You Can Discuss?",
+      "url": "https://www.ahmadsabri.org/2025/03/29032025-why-argue-when-you-can-discuss.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
