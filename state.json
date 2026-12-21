@@ -1,5 +1,5 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -19,7 +19,8 @@
       "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html",
       "https://www.ahmadsabri.org/2023/04/18042023-learning-pyramid.html",
       "https://www.ahmadsabri.org/2025/04/26042025-if-you-want-to-make-everyone.html",
-      "https://www.ahmadsabri.org/2023/08/23082023-power-of-purposeful-questions.html"
+      "https://www.ahmadsabri.org/2023/08/23082023-power-of-purposeful-questions.html",
+      "https://www.ahmadsabri.org/2023/06/03062023-why-impose-fear.html"
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
@@ -296,6 +297,16 @@
       "label": "Akhlak",
       "title": "Ledakan Maklumat: Ilmu Menilai Maklumat",
       "url": "https://www.ahmadsabri.org/2013/06/lambakan-maklumat-ilmu-vs-maklumat.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-21T20:24+08:00",
+      "label": "Kepimpinan",
+      "title": "Why IMPOSE Fear?!",
+      "url": "https://www.ahmadsabri.org/2023/06/03062023-why-impose-fear.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
