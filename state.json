@@ -1,5 +1,5 @@
 {
-  "next_label": 3,
+  "next_label": 4,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -26,7 +26,8 @@
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
       "https://www.ahmadsabri.org/2023/02/08022023-go-above-and-beyond.html",
       "https://www.ahmadsabri.org/2026/12/blog-post_16.html",
-      "https://www.ahmadsabri.org/2023/09/08092023-choosing-your-circle-how.html"
+      "https://www.ahmadsabri.org/2023/09/08092023-choosing-your-circle-how.html",
+      "https://www.ahmadsabri.org/2023/04/17042023-deliberate-living-mindfully.html"
     ],
     "Budaya Organisasi": [
       "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html",
@@ -307,6 +308,16 @@
       "label": "Kepimpinan",
       "title": "Why IMPOSE Fear?!",
       "url": "https://www.ahmadsabri.org/2023/06/03062023-why-impose-fear.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-22T03:58+08:00",
+      "label": "Psikologi",
+      "title": "Deliberate Living Mindfully",
+      "url": "https://www.ahmadsabri.org/2023/04/17042023-deliberate-living-mindfully.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
