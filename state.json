@@ -1,12 +1,13 @@
 {
-  "next_label": 0,
+  "next_label": 1,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
       "https://www.ahmadsabri.org/2020/04/moonsighting-ramadan-1441-moonsighting.html",
       "https://www.ahmadsabri.org/2011/12/al-hujurat-ayat-11-dan-12.html",
       "https://www.ahmadsabri.org/2026/12/blog-post_14.html",
-      "https://www.ahmadsabri.org/2021/03/24032021-celakakah-mereka-yang-bersolat.html"
+      "https://www.ahmadsabri.org/2021/03/24032021-celakakah-mereka-yang-bersolat.html",
+      "https://www.ahmadsabri.org/2012/05/siapa-makan-cili-dialah-terasa-pedas.html"
     ],
     "Akhlak": [
       "https://www.ahmadsabri.org/2025/03/30032025-adab.html",
@@ -340,6 +341,16 @@
       "label": "Komunikasi",
       "title": "Perasaan? Rasa? Ingat? Fikir? Berfikir dengan Hati atau dengan Akal",
       "url": "https://www.ahmadsabri.org/2012/02/perasaan-feel-think-ingat-fikir.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-23T01:45+08:00",
+      "label": "Hadis",
+      "title": "Siapa Makan Cili, Dialah Terasa Pedas: The Quran and Sunnah Are Reminders for All",
+      "url": "https://www.ahmadsabri.org/2012/05/siapa-makan-cili-dialah-terasa-pedas.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
