@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -40,7 +40,8 @@
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
       "https://www.ahmadsabri.org/2023/09/01092023-effective-communication.html",
       "https://www.ahmadsabri.org/2026/12/blog-post_717.html",
-      "https://www.ahmadsabri.org/2025/03/29032025-why-argue-when-you-can-discuss.html"
+      "https://www.ahmadsabri.org/2025/03/29032025-why-argue-when-you-can-discuss.html",
+      "https://www.ahmadsabri.org/2012/02/perasaan-feel-think-ingat-fikir.html"
     ]
   },
   "log": [
@@ -329,6 +330,16 @@
       "label": "Budaya Organisasi",
       "title": "Tellers vs Doers",
       "url": "https://www.ahmadsabri.org/2023/07/20072023-tellers-vs-doers.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-22T20:11+08:00",
+      "label": "Komunikasi",
+      "title": "Perasaan? Rasa? Ingat? Fikir? Berfikir dengan Hati atau dengan Akal",
+      "url": "https://www.ahmadsabri.org/2012/02/perasaan-feel-think-ingat-fikir.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
