@@ -1,5 +1,5 @@
 {
-  "next_label": 4,
+  "next_label": 5,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -33,7 +33,8 @@
       "https://www.ahmadsabri.org/2021/11/the-who-vs-what.html",
       "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html",
       "https://www.ahmadsabri.org/2023/05/07052023-transformation-please-join-us.html",
-      "https://www.ahmadsabri.org/2025/03/08032025-auditing-auditors-who-watches.html"
+      "https://www.ahmadsabri.org/2025/03/08032025-auditing-auditors-who-watches.html",
+      "https://www.ahmadsabri.org/2023/07/20072023-tellers-vs-doers.html"
     ],
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
@@ -318,6 +319,16 @@
       "label": "Psikologi",
       "title": "Deliberate Living Mindfully",
       "url": "https://www.ahmadsabri.org/2023/04/17042023-deliberate-living-mindfully.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-22T11:35+08:00",
+      "label": "Budaya Organisasi",
+      "title": "Tellers vs Doers",
+      "url": "https://www.ahmadsabri.org/2023/07/20072023-tellers-vs-doers.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
