@@ -1,5 +1,5 @@
 {
-  "next_label": 4,
+  "next_label": 5,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -38,7 +38,8 @@
       "https://www.ahmadsabri.org/2023/02/07022023-pelan-strategik-organisasi-pso.html",
       "https://www.ahmadsabri.org/2023/05/07052023-transformation-please-join-us.html",
       "https://www.ahmadsabri.org/2025/03/08032025-auditing-auditors-who-watches.html",
-      "https://www.ahmadsabri.org/2023/07/20072023-tellers-vs-doers.html"
+      "https://www.ahmadsabri.org/2023/07/20072023-tellers-vs-doers.html",
+      "https://www.ahmadsabri.org/2023/03/25032023-decisions.html"
     ],
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
@@ -384,6 +385,16 @@
       "label": "Psikologi",
       "title": "NO",
       "url": "https://www.ahmadsabri.org/2023/05/17052023-no.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-24T10:57+08:00",
+      "label": "Budaya Organisasi",
+      "title": "DECISIONS",
+      "url": "https://www.ahmadsabri.org/2023/03/25032023-decisions.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
