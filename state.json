@@ -1,5 +1,5 @@
 {
-  "next_label": 0,
+  "next_label": 1,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -7,7 +7,8 @@
       "https://www.ahmadsabri.org/2011/12/al-hujurat-ayat-11-dan-12.html",
       "https://www.ahmadsabri.org/2026/12/blog-post_14.html",
       "https://www.ahmadsabri.org/2021/03/24032021-celakakah-mereka-yang-bersolat.html",
-      "https://www.ahmadsabri.org/2012/05/siapa-makan-cili-dialah-terasa-pedas.html"
+      "https://www.ahmadsabri.org/2012/05/siapa-makan-cili-dialah-terasa-pedas.html",
+      "https://www.ahmadsabri.org/2012/06/bulan-oh-bulan-anak-bulan-oh-anak-bulan.html"
     ],
     "Akhlak": [
       "https://www.ahmadsabri.org/2025/03/30032025-adab.html",
@@ -406,6 +407,16 @@
       "label": "Komunikasi",
       "title": "Communicate! Communicate! Communicate!",
       "url": "https://www.ahmadsabri.org/2023/07/04072023-communicate-communicate.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-25T01:28+08:00",
+      "label": "Hadis",
+      "title": "Bulan oh Bulan, Anak Bulan oh Anak Bulan: Yakin kepada Pemerintah, Kikis Perpecahan",
+      "url": "https://www.ahmadsabri.org/2012/06/bulan-oh-bulan-anak-bulan-oh-anak-bulan.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
