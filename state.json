@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -52,7 +52,8 @@
       "https://www.ahmadsabri.org/2026/12/blog-post_717.html",
       "https://www.ahmadsabri.org/2025/03/29032025-why-argue-when-you-can-discuss.html",
       "https://www.ahmadsabri.org/2012/02/perasaan-feel-think-ingat-fikir.html",
-      "https://www.ahmadsabri.org/2023/07/04072023-communicate-communicate.html"
+      "https://www.ahmadsabri.org/2023/07/04072023-communicate-communicate.html",
+      "https://www.ahmadsabri.org/2024/05/16052024-dont-burden-busy-art-of.html"
     ]
   },
   "log": [
@@ -461,6 +462,16 @@
       "label": "Budaya Organisasi",
       "title": "UNDERSTANDING GENERATION GAP",
       "url": "https://www.ahmadsabri.org/2023/06/25062023-understanding-generation-gap.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-26T19:19+08:00",
+      "label": "Komunikasi",
+      "title": "\"Don't Burden the Busy\": The Art of Respecting Time and Effort",
+      "url": "https://www.ahmadsabri.org/2024/05/16052024-dont-burden-busy-art-of.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
