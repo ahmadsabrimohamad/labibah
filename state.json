@@ -1,5 +1,5 @@
 {
-  "next_label": 1,
+  "next_label": 2,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -18,7 +18,8 @@
       "https://www.ahmadsabri.org/2011/09/blog-post.html",
       "https://www.ahmadsabri.org/2013/06/lambakan-maklumat-ilmu-vs-maklumat.html",
       "https://www.ahmadsabri.org/2026/12/12122026-pengadu-domba-tidak-masuk.html",
-      "https://www.ahmadsabri.org/2025/01/30012025-power-of-questioning-in-islam.html"
+      "https://www.ahmadsabri.org/2025/01/30012025-power-of-questioning-in-islam.html",
+      "https://www.ahmadsabri.org/2026/12/blog-post_51.html"
     ],
     "Kepimpinan": [
       "https://www.ahmadsabri.org/2023/11/03112023-empowering-education-why.html",
@@ -483,6 +484,16 @@
       "label": "Hadis",
       "title": "Culture of Fear: Seeking Truth Beyond the Comfort Zone",
       "url": "https://www.ahmadsabri.org/2013/04/culture-of-fear.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-27T10:01+08:00",
+      "label": "Akhlak",
+      "title": "Sebaik-baik Kamu: Belajar dan Mengajar al-Quran",
+      "url": "https://www.ahmadsabri.org/2026/12/blog-post_51.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
