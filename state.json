@@ -1,5 +1,5 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -28,7 +28,8 @@
       "https://www.ahmadsabri.org/2023/08/23082023-power-of-purposeful-questions.html",
       "https://www.ahmadsabri.org/2023/06/03062023-why-impose-fear.html",
       "https://www.ahmadsabri.org/2019/12/blog-post_31.html",
-      "https://www.ahmadsabri.org/2023/05/15052023-give-me-loyalty.html"
+      "https://www.ahmadsabri.org/2023/05/15052023-give-me-loyalty.html",
+      "https://www.ahmadsabri.org/2015/04/farewell-speech-smk-putra-thank-you-for.html"
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
@@ -494,6 +495,16 @@
       "label": "Akhlak",
       "title": "Sebaik-baik Kamu: Belajar dan Mengajar al-Quran",
       "url": "https://www.ahmadsabri.org/2026/12/blog-post_51.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-27T19:29+08:00",
+      "label": "Kepimpinan",
+      "title": "Farewell Speech SMK Putra: Thank you for letting me be the ripple in your comfort zone",
+      "url": "https://www.ahmadsabri.org/2015/04/farewell-speech-smk-putra-thank-you-for.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
