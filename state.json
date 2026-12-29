@@ -1,5 +1,5 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -31,7 +31,8 @@
       "https://www.ahmadsabri.org/2023/06/03062023-why-impose-fear.html",
       "https://www.ahmadsabri.org/2019/12/blog-post_31.html",
       "https://www.ahmadsabri.org/2023/05/15052023-give-me-loyalty.html",
-      "https://www.ahmadsabri.org/2015/04/farewell-speech-smk-putra-thank-you-for.html"
+      "https://www.ahmadsabri.org/2015/04/farewell-speech-smk-putra-thank-you-for.html",
+      "https://www.ahmadsabri.org/2021/07/nutp-dan-tekanan-guru.html"
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
@@ -560,6 +561,16 @@
       "label": "Akhlak",
       "title": "I am 50",
       "url": "https://www.ahmadsabri.org/2025/01/01012025-i-am-50.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-29T21:10+08:00",
+      "label": "Kepimpinan",
+      "title": "NUTP dan Tekanan Guru: Kembali kepada Niat Asal Menjadi Guru",
+      "url": "https://www.ahmadsabri.org/2021/07/nutp-dan-tekanan-guru.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
