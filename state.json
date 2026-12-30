@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -64,7 +64,8 @@
       "https://www.ahmadsabri.org/2012/02/perasaan-feel-think-ingat-fikir.html",
       "https://www.ahmadsabri.org/2023/07/04072023-communicate-communicate.html",
       "https://www.ahmadsabri.org/2024/05/16052024-dont-burden-busy-art-of.html",
-      "https://www.ahmadsabri.org/2023/04/03042023-power-of-less-talk-more.html"
+      "https://www.ahmadsabri.org/2023/04/03042023-power-of-less-talk-more.html",
+      "https://www.ahmadsabri.org/2024/02/25022024-mindful-steps-navigating.html"
     ]
   },
   "log": [
@@ -593,6 +594,16 @@
       "label": "Budaya Organisasi",
       "title": "Taking the Obvious Route vs. The Road Less Taken in HR Decision-Making (With a Twist)",
       "url": "https://www.ahmadsabri.org/2025/04/04042025-taking-obvious-route-vs-road.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-30T20:21+08:00",
+      "label": "Komunikasi",
+      "title": "Mindful Steps: Navigating Relationships with Tact and Diplomacy",
+      "url": "https://www.ahmadsabri.org/2024/02/25022024-mindful-steps-navigating.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
