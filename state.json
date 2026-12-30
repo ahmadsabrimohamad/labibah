@@ -1,5 +1,5 @@
 {
-  "next_label": 4,
+  "next_label": 5,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -53,7 +53,8 @@
       "https://www.ahmadsabri.org/2023/07/20072023-tellers-vs-doers.html",
       "https://www.ahmadsabri.org/2023/03/25032023-decisions.html",
       "https://www.ahmadsabri.org/2023/06/25062023-understanding-generation-gap.html",
-      "https://www.ahmadsabri.org/2026/12/27122026-budaya-yang-tidak-tertulis.html"
+      "https://www.ahmadsabri.org/2026/12/27122026-budaya-yang-tidak-tertulis.html",
+      "https://www.ahmadsabri.org/2025/04/04042025-taking-obvious-route-vs-road.html"
     ],
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
@@ -582,6 +583,16 @@
       "label": "Psikologi",
       "title": "Be The Better Person: Kebaikan Dibalas Tuba, Kita Balas dengan Penawar",
       "url": "https://www.ahmadsabri.org/2019/12/be-better-person.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2026-12-30T11:05+08:00",
+      "label": "Budaya Organisasi",
+      "title": "Taking the Obvious Route vs. The Road Less Taken in HR Decision-Making (With a Twist)",
+      "url": "https://www.ahmadsabri.org/2025/04/04042025-taking-obvious-route-vs-road.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
