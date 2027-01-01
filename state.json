@@ -1,5 +1,5 @@
 {
-  "next_label": 4,
+  "next_label": 5,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -58,7 +58,8 @@
       "https://www.ahmadsabri.org/2023/03/25032023-decisions.html",
       "https://www.ahmadsabri.org/2023/06/25062023-understanding-generation-gap.html",
       "https://www.ahmadsabri.org/2026/12/27122026-budaya-yang-tidak-tertulis.html",
-      "https://www.ahmadsabri.org/2025/04/04042025-taking-obvious-route-vs-road.html"
+      "https://www.ahmadsabri.org/2025/04/04042025-taking-obvious-route-vs-road.html",
+      "https://www.ahmadsabri.org/2023/08/04082023-striking-balance-high.html"
     ],
     "Komunikasi": [
       "https://www.ahmadsabri.org/2024/02/13022024-unpacking-phrase-speak-only.html",
@@ -648,6 +649,16 @@
       "label": "Psikologi",
       "title": "The More We Learn, the More We Realize How Little We Know: Embracing Continuous Learning, Unlearning, and Relearning",
       "url": "https://www.ahmadsabri.org/2023/04/01042023-more-we-learn-more-we-realize.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2027-01-01T11:21+08:00",
+      "label": "Budaya Organisasi",
+      "title": "Striking the Balance: High Performers and High Trust in the Workplace",
+      "url": "https://www.ahmadsabri.org/2023/08/04082023-striking-balance-high.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
