@@ -1,5 +1,5 @@
 {
-  "next_label": 5,
+  "next_label": 0,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -70,7 +70,8 @@
       "https://www.ahmadsabri.org/2023/07/04072023-communicate-communicate.html",
       "https://www.ahmadsabri.org/2024/05/16052024-dont-burden-busy-art-of.html",
       "https://www.ahmadsabri.org/2023/04/03042023-power-of-less-talk-more.html",
-      "https://www.ahmadsabri.org/2024/02/25022024-mindful-steps-navigating.html"
+      "https://www.ahmadsabri.org/2024/02/25022024-mindful-steps-navigating.html",
+      "https://www.ahmadsabri.org/2023/07/25072023-striking-perfect-balance-art.html"
     ]
   },
   "log": [
@@ -659,6 +660,16 @@
       "label": "Budaya Organisasi",
       "title": "Striking the Balance: High Performers and High Trust in the Workplace",
       "url": "https://www.ahmadsabri.org/2023/08/04082023-striking-balance-high.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2027-01-01T21:16+08:00",
+      "label": "Komunikasi",
+      "title": "Striking the Perfect Balance: The Art of Being Assertive",
+      "url": "https://www.ahmadsabri.org/2023/07/25072023-striking-perfect-balance-art.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
