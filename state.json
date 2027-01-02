@@ -1,5 +1,5 @@
 {
-  "next_label": 2,
+  "next_label": 3,
   "posted": {
     "Hadis": [
       "https://www.ahmadsabri.org/2026/09/18092026-jangan-balas-celaan-dengan.html",
@@ -37,7 +37,8 @@
       "https://www.ahmadsabri.org/2023/05/15052023-give-me-loyalty.html",
       "https://www.ahmadsabri.org/2015/04/farewell-speech-smk-putra-thank-you-for.html",
       "https://www.ahmadsabri.org/2021/07/nutp-dan-tekanan-guru.html",
-      "https://www.ahmadsabri.org/2026/12/28122026-kuasa-mendengar-kemahiran.html"
+      "https://www.ahmadsabri.org/2026/12/28122026-kuasa-mendengar-kemahiran.html",
+      "https://www.ahmadsabri.org/2023/05/12052023-tell-sell-consult-join.html"
     ],
     "Psikologi": [
       "https://www.ahmadsabri.org/2023/04/28042023-maximizing-your-time.html",
@@ -692,6 +693,16 @@
       "label": "Akhlak",
       "title": "Smile: A Simple Act with Profound Impact",
       "url": "https://www.ahmadsabri.org/2023/08/03082023-smile-simple-act-with-profound.html",
+      "results": {
+        "threads": "skipped (tiada token)",
+        "instagram": "skipped (tiada token)"
+      }
+    },
+    {
+      "time": "2027-01-02T19:48+08:00",
+      "label": "Kepimpinan",
+      "title": "TELL > SELL > CONSULT > JOIN",
+      "url": "https://www.ahmadsabri.org/2023/05/12052023-tell-sell-consult-join.html",
       "results": {
         "threads": "skipped (tiada token)",
         "instagram": "skipped (tiada token)"
